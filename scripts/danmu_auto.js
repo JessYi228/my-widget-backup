@@ -13339,7 +13339,7 @@ ${path2}?${sortedQuery}`;
   }
   /**
    * 获取网页版弹幕 (终极降级方法)
-   * 自动处理复合 ID 的解包
+   * 自动处理���合 ID 的解包
    */
   async getWebDanmuFallback(id) {
     let realEpisodeId = id;
