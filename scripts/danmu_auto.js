@@ -9998,7 +9998,7 @@ var LANG_CN_MANDARIN = "\u666E\u901A[\u8BDD\u8A71]|[\u56FD\u570B][\u8BED\u8A9E]|
   { regex: /(剧场版|劇場版|the\s*movie|theatrical|movie|film|电影)/i, val: "MOVIE" },
   { regex: /(续篇|续集)/, val: "SEQUEL" },
   { regex: /\b(sp|special)\d*\b/i, val: "SP" },
-  // 回退：清洗后以数字结尾（如 "タイトル2"）��为 S{N}
+  // 回退：清洗后以数字结尾（如 "タイトル2"）视为 S{N}
   { regex: /[^0-9](\d)$/, prefix: "S", useCleaned: !0 }
 ], SpecialSeriesRegistry = [
   {
@@ -13339,7 +13339,7 @@ ${path2}?${sortedQuery}`;
   }
   /**
    * 获取网页版弹幕 (终极降级方法)
-   * 自动处理���合 ID 的解包
+   * 自动处理复合 ID 的解包
    */
   async getWebDanmuFallback(id) {
     let realEpisodeId = id;
@@ -15544,7 +15544,7 @@ var _IqiyiSource = class _IqiyiSource extends BaseSource {
   }
   /**
    * 展开一季的分集数据：分季组数据按集数区间分段返回，分段可以是分集数组，
-   * 也可以是带 data 的对象，分页形式则直接给出分集数组
+   * 也可以是带 data 的对象，分页形式则��接给出分集数组
    * @param {object} videosData - 分季组数据
    * @returns {Array} 分集原始数据数组
    */
