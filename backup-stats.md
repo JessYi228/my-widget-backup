@@ -1,15 +1,15 @@
 ## 📊 备份统计
 
-- 🕒 最后更新: 2026-12-05 19:05:33
+- 🕒 最后更新: 2026-12-06 01:29:35
 - 📁 脚本数量: 10
 - 📄 脚本列表:
 
   - IMDb.js (14921 bytes)
   - combined.js (205534 bytes)
   - danmu.js (6398 bytes)
-  - danmu_auto.js (826280 bytes)
+  - danmu_auto.js (826292 bytes)
   - danmu_playurl.js (46921 bytes)
-  - douban.js (98183 bytes)
+  - douban.js (98138 bytes)
   - letterboxd.js (34444 bytes)
   - person_movie.js (7843 bytes)
   - trakt.js (18207 bytes)
