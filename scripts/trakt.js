@@ -435,7 +435,7 @@ async function loadSuggestionItems(params = {}) {
         const maxNum = (page) * count
 
         if (!cookie) {
-            throw new Error("���须提供用户Cookie");
+            throw new Error("必须提供用户Cookie");
         }
 
         let url = `https://trakt.tv/${type}/recommendations`;
