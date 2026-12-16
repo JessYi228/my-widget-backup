@@ -4,7 +4,7 @@
  * tmdbId: TMDB ID，Optional
  * type: 类型，tv | movie
  * title: 搜索关键词
- * seriesName：剧名，Optional
+ * seriesName：剧���，Optional
  * episodeName：集名，Optional
  * airDate：播出日期，Optional
  * runtime：时长，Optional
@@ -50,7 +50,7 @@ WidgetMetadata = {
     {
       //id需固定为getDetail
       id: "getDetail",
-      title: "获取详情",
+      title: "获���详情",
       functionName: "getDetailById",
       type: "danmu",
       params: [],
@@ -279,7 +279,7 @@ function filterAnimes(rawAnimes, type, season, queryTitle) {
       if (type === "movie") {
         return movieTypes.some(t => t.toLowerCase() === animeType);
       }
-      // tv 类型兜底：只排除电影类型，其余都算剧集
+      // tv 类型兜底：只排除电影类型，其余都算剧��
       if (type === "tv") {
         return !movieTypes.some(t => t.toLowerCase() === animeType);
       }
@@ -502,7 +502,7 @@ function convertChineseNumber(chineseNumber) {
     const char = chineseNumber[i];
     
     if (digits[char] !== undefined) {
-      // 数字
+      // 数���
       current = digits[char];
     } else if (units[char] !== undefined) {
       // 单位
