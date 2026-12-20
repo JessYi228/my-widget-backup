@@ -106,7 +106,7 @@ WidgetMetadata = {
               value: "https://m.douban.com/subject_collection/show_hot",
             },
             {
-              title: "热播动漫",
+              title: "��播动漫",
               value: "https://m.douban.com/subject_collection/tv_animation",
             },
             {
@@ -473,7 +473,7 @@ WidgetMetadata = {
           title: "年份",
           type: "enumeration",
           enumOptions: [
-            { title: "全部年份", value: "" },
+            { title: "���部年份", value: "" },
             { title: `本年度（${currentYear}）`, value: "current" },
             { title: "自定义年份", value: "custom" },
             { title: "2025", value: "2025" },
@@ -694,7 +694,7 @@ WidgetMetadata = {
             {"title":"黄渤","value":"黄渤"}, {"title":"徐峥","value":"徐峥"}, {"title":"王宝强","value":"王宝强"},
             {"title":"吴京","value":"吴京"}, {"title":"张译","value":"张译"}, {"title":"沈腾","value":"沈腾"},
             {"title":"葛优","value":"葛优"}, {"title":"邓超","value":"邓超"}, {"title":"陈道明","value":"陈道明"},
-            {"title":"张国立","value":"张国立"}, {"title":"姜文","value":"姜文"}, {"title":"孙红雷","value":"孙红雷"},
+            {"title":"张国立","value":"张国立"}, {"title":"姜文","value":"��文"}, {"title":"孙红雷","value":"孙红雷"},
             {"title":"黄晓明","value":"黄晓明"}, {"title":"陈坤","value":"陈坤"}, {"title":"胡歌","value":"胡歌"},
             {"title":"张涵予","value":"张涵予"}, {"title":"刘烨","value":"刘烨"}, {"title":"吴秀波","value":"吴秀波"},
             {"title":"李晨","value":"李晨"}, {"title":"冯绍峰","value":"冯绍峰"}, {"title":"黄轩","value":"黄轩"},
@@ -704,7 +704,7 @@ WidgetMetadata = {
             {"title":"李现","value":"李现"}, {"title":"任嘉伦","value":"任嘉伦"}, {"title":"靳东","value":"靳东"},
             {"title":"廖凡","value":"廖凡"}, {"title":"潘粤明","value":"潘粤明"}, {"title":"马天宇","value":"马天宇"},
             {"title":"林更新","value":"林更新"}, {"title":"佟大为","value":"佟大为"}, {"title":"陈赫","value":"陈赫"},
-            {"title":"杜淳","value":"杜淳"}, {"title":"冯远征","value":"冯远征"}, {"title":"王志文","value":"王志文"},
+            {"title":"杜淳","value":"杜淳"}, {"title":"冯远征","value":"冯远征"}, {"title":"王志文","value":"��志文"},
             {"title":"李保田","value":"李保田"}, {"title":"陈宝国","value":"陈宝国"}, {"title":"张丰毅","value":"张丰毅"},
             {"title":"朱亚文","value":"朱亚文"}, {"title":"陈晓","value":"陈晓"}, {"title":"于和伟","value":"于和伟"},
             {"title":"张嘉译","value":"张嘉译"}, {"title":"王学圻","value":"王学圻"}, {"title":"濮存昕","value":"濮存昕"}
@@ -796,7 +796,7 @@ WidgetMetadata = {
         },
         {
           name: "jk_actor_select",
-          title: "筛选日韩男演员",
+          title: "筛选日韩男��员",
           type: "enumeration",
           belongTo: {
             paramName: "name_type",
