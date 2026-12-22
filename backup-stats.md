@@ -1,6 +1,6 @@
 ## 📊 备份统计
 
-- 🕒 最后更新: 2026-12-22 13:30:39
+- 🕒 最后更新: 2026-12-22 20:13:33
 - 📁 脚本数量: 10
 - 📄 脚本列表:
 
@@ -9,8 +9,8 @@
   - danmu.js (6398 bytes)
   - danmu_auto.js (885967 bytes)
   - danmu_playurl.js (46921 bytes)
-  - douban.js (98138 bytes)
+  - douban.js (98156 bytes)
   - letterboxd.js (34438 bytes)
   - person_movie.js (7843 bytes)
-  - trakt.js (18210 bytes)
-  - undefined (25808 bytes)
+  - trakt.js (18207 bytes)
+  - undefined (25820 bytes)
